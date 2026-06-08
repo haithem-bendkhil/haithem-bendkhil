@@ -1,10 +1,10 @@
 # Haithem Ben Dkhil
 
-Software Engineer based in Tunis, Tunisia — I build backend systems for SaaS products.
+Software Engineer based in Tunis, Tunisia
 
 I work mainly in **C# / ASP.NET Core**, designing scalable, well-tested backend services with Domain-Driven Design, CQRS, and Clean Architecture. Day to day I build REST APIs, event-driven features, and file-ingestion pipelines for AI-powered SaaS platforms, and I maintain internal .NET tooling used across teams.
 
-Most of my recent and professional work lives in private and company repositories. The public repos here are mostly older projects I built for fun — small games, simulations, and experiments. I'm passionate about game development and have had my fair share of failed side projects; they're a fair window into how I like to tinker with real-time systems and graphics.
+The public repos here are mostly older projects I built for fun — small games, simulations, and experiments. I'm passionate about game development and have had my fair share of failed side projects; they're a fair window into how I like to tinker with real-time systems and graphics.
 
 ## Tech I work with
 
